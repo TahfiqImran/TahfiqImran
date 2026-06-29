@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi there! 👋 I'm Muhammad Tahfiq Imran
 
-<!--
-**TahfiqImran/TahfiqImran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Data Science graduate currently working as a Data Center Engineer at Oracle. My background combines data analytics, software development, and mission-critical infrastructure operations.
 
-Here are some ideas to get you started:
+I am passionate about transforming raw data into meaningful insights through analytics, automation, and visualization. My long-term goal is to build a career in Business Intelligence, Data Analytics, and AI-driven decision making.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+I am currently building my Data Analytics portfolio by developing real-world projects involving:
+
+- Business Intelligence dashboards
+- Data analysis using Python and SQL
+- Process automation
+- API integration
+- Data visualization
+- Machine Learning applications
+
+---
+
+## 🛠️ Tools & Technologies
+
+### Programming
+- Python
+- SQL
+
+### Data Analytics
+- Power BI
+- Excel
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+
+### Database
+- PostgreSQL
+- Firebase
+
+### Cloud & Infrastructure
+- AWS
+- Oracle Data Center
+- Linux
+
+### Others
+- Git
+- Odoo ERP
+
+---
+
+⭐ Thank you for visiting my profile!
