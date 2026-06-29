@@ -37,7 +37,7 @@ I am currently building my Data Analytics portfolio by developing real-world pro
 
 ### Cloud & Infrastructure
 - AWS
-- Oracle Data Center
+- YTL Data Center
 - Linux
 
 ### Others
